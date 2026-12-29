@@ -373,7 +373,7 @@
     addEventListener('resize', medir);
     addEventListener('hashchange', medir); // al volver al inicio ya se saltó arriba: recalcula sin esperar un scroll
     medir();
-    if (document.fonts) document.fonts.ready.then(medir); // la letra Anton cambia un poco la altura al cargar
+    if (document.fonts) document.fonts.ready.then(medir); // la letra Oswald cambia un poco la altura al cargar
 
     if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
       let rafP = 0, ex = 0, ey = 0;
